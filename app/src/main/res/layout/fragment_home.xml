@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+	<LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+		<TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Домашняя бухгалтерия"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="32dp" />
+
+		<!-- Карточка баланса -->
+		<LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_background"
+            android:padding="20dp"
+            android:layout_marginBottom="24dp"
+            android:elevation="4dp">
+
+			<TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Текущий баланс"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp" />
+
+			<TextView
+                android:id="@+id/balanceTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 ₽"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/holo_green_dark" />
+
+		</LinearLayout>
+
+		<!-- Статистика -->
+		<LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="32dp">
+
+			<LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@android:color/holo_green_light"
+                android:padding="16dp"
+                android:layout_marginEnd="8dp">
+
+				<TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Доходы"
+                    android:textSize="14sp" />
+
+				<TextView
+                    android:id="@+id/incomeTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0 ₽"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+			</LinearLayout>
+
+			<LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@android:color/holo_red_light"
+                android:padding="16dp"
+                android:layout_marginStart="8dp">
+
+				<TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Расходы"
+                    android:textSize="14sp" />
+
+				<TextView
+                    android:id="@+id/expenseTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0 ₽"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+			</LinearLayout>
+
+		</LinearLayout>
+
+		<!-- Кнопки действий -->
+		<Button
+            android:id="@+id/addTransactionButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💳 Добавить транзакцию"
+            android:layout_marginBottom="12dp"
+            android:textSize="16sp" />
+
+		<Button
+            android:id="@+id/scanReceiptButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📷 Сканировать чек"
+            android:backgroundTint="@android:color/holo_green_dark"
+            android:layout_marginBottom="12dp"
+            android:textSize="16sp" />
+
+		<Button
+            android:id="@+id/statisticsButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📊 Статистика"
+            android:backgroundTint="@android:color/holo_blue_light"
+            android:textSize="16sp" />
+
+		<Button
+    android:id="@+id/emailReceiptButton"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="📧 Добавить чек из email"
+    android:backgroundTint="@color/teal_700"
+    android:layout_marginBottom="12dp"
+    android:textSize="16sp" />
+
+	</LinearLayout>
+
+</ScrollView>

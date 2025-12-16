@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+	<fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.homefinance.uii.fragments.HomeFragment"
+        android:label="Главная"
+        tools:layout="@layout/fragment_home" />
+
+	<fragment
+        android:id="@+id/transactionsFragment"
+        android:name="com.example.homefinance.uii.fragments.TransactionsFragment"
+        android:label="Транзакции"
+        tools:layout="@layout/fragment_transactions" />
+
+	<fragment
+        android:id="@+id/cameraFragment"
+        android:name="com.example.homefinance.uii.fragments.CameraFragment"
+        android:label="Сканирование чека"
+        tools:layout="@layout/fragment_camera" />
+
+	<fragment
+        android:id="@+id/statisticsFragment"
+        android:name="com.example.homefinance.uii.fragments.StatisticsFragment"
+        android:label="Статистика"
+        tools:layout="@layout/fragment_statistics_enhanced" />
+
+	<!-- Новые фрагменты -->
+	<fragment
+        android:id="@+id/goalsFragment"
+        android:name="com.example.homefinance.uii.fragments.GoalsFragment"
+        android:label="Цели"
+        tools:layout="@layout/fragment_goals" />
+
+	<fragment
+        android:id="@+id/budgetsFragment"
+        android:name="com.example.homefinance.uii.fragments.BudgetsFragment"
+        android:label="Бюджеты"
+        tools:layout="@layout/fragment_budgets" />
+
+	<fragment
+        android:id="@+id/tipsFragment"
+        android:name="com.example.homefinance.uii.fragments.TipsFragment"
+        android:label="Советы"
+        tools:layout="@layout/fragment_tips" />
+
+	<fragment
+        android:id="@+id/manualInputFragment"
+        android:name="com.example.homefinance.uii.fragments.ManualInputFragment"
+        android:label="Ручной ввод"
+        tools:layout="@layout/fragment_manual_input" />
+
+	<!-- Добавить action для перехода из CameraFragment -->
+	<action
+        android:id="@+id/action_camera_to_manualInput"
+        app:destination="@id/manualInputFragment" />
+
+</navigation>

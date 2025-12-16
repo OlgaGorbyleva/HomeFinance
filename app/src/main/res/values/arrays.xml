@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="categories">
+        <item>Продукты</item>
+        <item>Транспорт</item>
+        <item>Еда вне дома</item>
+        <item>Развлечения</item>
+        <item>Одежда</item>
+        <item>Здоровье</item>
+        <item>Косметика</item>
+        <item>Покупки</item>
+        <item>Коммуналка</item>
+        <item>Прочее</item>
+    </string-array>
+</resources>

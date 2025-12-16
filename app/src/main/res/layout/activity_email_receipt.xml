@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/white">
+
+	<LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+		<TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Добавление чека из email"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"
+            android:textColor="@color/purple_500" />
+
+		<com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:boxCornerRadiusBottomEnd="8dp"
+            app:boxCornerRadiusBottomStart="8dp"
+            app:boxCornerRadiusTopEnd="8dp"
+            app:boxCornerRadiusTopStart="8dp">
+
+			<com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/subjectEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Тема письма"
+                android:inputType="text" />
+
+		</com.google.android.material.textfield.TextInputLayout>
+
+		<com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:boxCornerRadiusBottomEnd="8dp"
+            app:boxCornerRadiusBottomStart="8dp"
+            app:boxCornerRadiusTopEnd="8dp"
+            app:boxCornerRadiusTopStart="8dp">
+
+			<com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/bodyEditText"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:hint="Текст письма (содержимое чека)"
+                android:inputType="textMultiLine"
+                android:gravity="top" />
+
+		</com.google.android.material.textfield.TextInputLayout>
+
+		<Button
+            android:id="@+id/processEmailButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📧 Обработать чек из email"
+            android:textSize="16sp"
+            android:backgroundTint="@color/purple_500"
+            android:textColor="@color/white"
+            android:layout_marginBottom="12dp" />
+
+		<!-- Новая кнопка для загрузки файла -->
+		<Button
+            android:id="@+id/loadFileButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📁 Загрузить чек из файла"
+            android:textSize="16sp"
+            android:backgroundTint="@color/teal_700"
+            android:textColor="@color/white"
+            android:layout_marginBottom="12dp" />
+
+		<Button
+            android:id="@+id/useSampleButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔄 Использовать пример"
+            android:textSize="16sp"
+            android:backgroundTint="@color/teal_200"
+            android:textColor="@color/black"
+            android:layout_marginBottom="12dp" />
+
+		<Button
+            android:id="@+id/backButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Назад"
+            android:textSize="16sp"
+            android:layout_marginBottom="24dp" />
+
+		<TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Как это работает?"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+		<TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Скопируйте тему и текст чека из email\n2. Вставьте в поля выше\n3. Нажмите 'Обработать чек'\n4. Система автоматически определит сумму и категорию\n\nИЛИ\n\nЗагрузите файл с чеком - система автоматически создаст транзакцию"
+            android:textSize="14sp"
+            android:textColor="#666"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="16dp" />
+
+		<TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Поддерживаемые форматы:"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+		<TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Супермаркеты\n• АЗС\n• Рестораны и кафе\n• Онлайн-магазины\n• Коммунальные услуги\n• Текстовые файлы (.txt)"
+            android:textSize="12sp"
+            android:textColor="#666"
+            android:background="@color/teal_200"
+            android:padding="16dp" />
+
+	</LinearLayout>
+
+</ScrollView>

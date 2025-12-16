@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+	<argument
+        android:name="recognized_text"
+        app:argType="string"
+        android:defaultValue="" />
+
+</navigation>
